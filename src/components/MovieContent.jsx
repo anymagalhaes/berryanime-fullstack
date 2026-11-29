@@ -5,6 +5,9 @@ function MovieContent() {
     return (
         <div>
             <HeroSection />
+            <div className=''>
+
+            </div>
         </div>
     );
 }
