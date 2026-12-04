@@ -13,7 +13,7 @@ function MovieContent() {
                 <GenreSection />
             </div>
             {/* conditional rendering */}
-            <MovieDetails />
+            {/* <MovieDetails /> */}
         </>
     );
 }
