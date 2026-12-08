@@ -6,7 +6,8 @@ import ScrollToTop from './components/scrollToTop';
 
 function App() {
   return (
-    <div className='min-h-screen text-white'>
+    <MoviesProvider>
+      <div className='min-h-screen text-white'>
       <Navbar />
       <main>
         <MovieContent />
@@ -14,6 +15,7 @@ function App() {
       <Footer />
       <ScrollToTop />
     </div>
+    </MoviesProvider>
   );
 }
 
